@@ -1,0 +1,67 @@
+ĐH Khoa học Tự nhiên (VNU-HUS)|Máy tính và Khoa học thông tin|26.8|26.6|26.5|A00, A01
+ĐH Khoa học Tự nhiên (VNU-HUS)|Toán tin|26.5|26.3|26.2|A00, A01
+ĐH Khoa học Tự nhiên (VNU-HUS)|Hóa học|25.5|25.1|25.0|A00, B00
+ĐH Khoa học Tự nhiên (VNU-HUS)|Sinh học|24.5|24.0|24.2|B00
+ĐH Khoa học Tự nhiên (VNU-HUS)|Khí tượng và Khí hậu học|22.5|22.0|22.2|A00, A01
+ĐH Khoa học Tự nhiên (VNU-HUS)|Khoa học Môi trường|22.0|21.5|21.8|A00, B00
+ĐH KHXH&NV (VNU-USSH)|Báo chí|28.5|28.4|28.5|C00, D01, D78
+ĐH KHXH&NV (VNU-USSH)|Tâm lý học|28.2|28.0|28.2|C00, D01, D78
+ĐH KHXH&NV (VNU-USSH)|Đông phương học|28.5|28.1|28.0|C00, D01, D78
+ĐH KHXH&NV (VNU-USSH)|Tôn giáo học|23.5|23.0|23.2|C00, D01, D78
+ĐH KHXH&NV (VNU-USSH)|Nhân học|23.0|22.5|22.8|C00, D01, D78
+ĐH Ngoại ngữ (VNU-ULIS)|Sư phạm Tiếng Anh|28.2|28.0|28.1|D01
+ĐH Ngoại ngữ (VNU-ULIS)|Ngôn ngữ Anh|27.5|27.2|27.0|D01
+ĐH Ngoại ngữ (VNU-ULIS)|Ngôn ngữ Trung Quốc|28.0|27.8|27.6|D01, D04
+ĐH Ngoại ngữ (VNU-ULIS)|Ngôn ngữ Ả Rập|24.5|24.0|24.2|D01, D78
+ĐH Công nghệ (VNU-UET)|Công nghệ thông tin|28.0|27.8|27.9|A00, A01
+ĐH Công nghệ (VNU-UET)|Khoa học Máy tính|28.2|28.0|28.1|A00, A01
+ĐH Công nghệ (VNU-UET)|Kỹ thuật Nông nghiệp|23.0|22.5|22.8|A00, A01, B00
+ĐH Kinh tế (VNU-UEB)|Kinh tế quốc tế|27.5|27.3|27.2|A01, D01, D07
+ĐH Kinh tế (VNU-UEB)|Tài chính - Ngân hàng|26.8|26.5|26.3|A01, D01, D07
+ĐH Y Dược (VNU-UMP)|Y khoa|27.8|27.5|27.3|B00
+ĐH Y Dược (VNU-UMP)|Điều dưỡng|24.5|24.0|23.8|B00
+ĐH Luật (VNU-UL)|Luật|27.2|27.0|26.8|A00, C00, D01
+ĐH Bách khoa Hà Nội (HUST)|Khoa học máy tính (IT1)|28.8|28.5|28.9|A00, A01
+ĐH Bách khoa Hà Nội (HUST)|Kỹ thuật Cơ điện tử (ME2)|27.5|27.2|27.5|A00, A01
+ĐH Bách khoa Hà Nội (HUST)|Kỹ thuật Môi trường (EV1)|23.5|23.0|23.2|A00, A01, B00
+ĐH Bách khoa Hà Nội (HUST)|Kỹ thuật Vật liệu (MS1)|23.8|23.2|23.5|A00, A01
+ĐH Kinh tế Quốc dân (NEU)|Logistics và Quản lý chuỗi cung ứng|27.8|27.5|27.8|A00, A01, D01, D07
+ĐH Kinh tế Quốc dân (NEU)|Marketing|27.5|27.2|27.4|A00, A01, D01, D07
+Đại học Hà Nội (HANU)|Ngôn ngữ Anh|27.0|26.8|26.5|D01
+Đại học Hà Nội (HANU)|Nghiên cứu phát triển|23.5|23.0|23.2|D01, D78
+ĐH Ngoại Thương (FTU)|Kinh tế đối ngoại|28.2|28.0|28.2|A00, A01, D01, D07
+ĐH Y Hà Nội (HMU)|Y khoa|28.5|28.2|28.8|B00
+ĐH Y Hà Nội (HMU)|Y tế Công cộng|23.0|22.5|22.8|B00
+ĐH Y Hà Nội (HMU)|Điều dưỡng (phân hiệu Thanh Hóa)|22.5|22.0|22.4|B00
+Học viện Quân Y|Y khoa|27.5|27.1|27.5|A00, B00
+ĐH Kiến trúc Hà Nội (HAU)|Kiến trúc|24.5|24.0|24.2|V00
+ĐH Kiến trúc Hà Nội (HAU)|Công nghệ kỹ thuật VLXD|22.0|21.5|21.8|A00, A01
+ĐH Kiến trúc Hà Nội (HAU)|Kỹ thuật cấp thoát nước|21.5|21.0|21.2|A00, A01
+ĐH Kiến trúc Hà Nội (HAU)|Kỹ thuật hạ tầng đô thị|22.5|22.0|22.2|A00, A01
+Học viện Ngân hàng (HVNH)|Tài chính - Ngân hàng|26.5|26.2|26.0|A00, A01, D01, D07
+Học viện Báo chí & Tuyên truyền|Báo truyền hình|27.5|27.2|27.0|C00, D01, D78
+Học viện Báo chí & Tuyên truyền|Chính trị học|23.5|23.0|23.2|C00, C15, D01
+Học viện CN Bưu chính Viễn thông|Công nghệ thông tin|26.8|26.5|26.6|A00, A01
+Học viện CN Bưu chính Viễn thông|Công nghệ kỹ thuật Điện, Điện tử|24.5|24.0|24.2|A00, A01
+Học viện Ngoại giao|Quan hệ quốc tế|27.5|27.2|27.0|A01, D01, D07
+ĐH Thương mại (TMU)|Marketing|26.5|26.2|26.0|A00, A01, D01, D07
+ĐH Thương mại (TMU)|Kinh tế du lịch|24.5|24.0|24.2|A00, A01, D01, D07
+Học viện Tài chính (AOF)|Kế toán|26.5|26.2|26.0|A00, A01, D01, D07
+Học viện An ninh nhân dân|Nghiệp vụ An ninh (Nam)|26.5|26.0|26.2|A00, A01, C03, D01
+Học viện Kỹ thuật Mật mã|An toàn thông tin|25.5|25.0|25.2|A00, A01, D90
+ĐH Thủy Lợi (TLU)|Công nghệ thông tin|24.5|24.0|24.2|A00, A01
+ĐH Thủy Lợi (TLU)|Logistics và Quản lý chuỗi cung ứng|24.0|23.5|23.8|A00, A01, D01
+ĐH Thủy Lợi (TLU)|Kỹ thuật Xây dựng|22.0|21.5|21.8|A00, A01
+ĐH Thủy Lợi (TLU)|Kỹ thuật Tài nguyên nước|21.5|21.0|21.2|A00, A01
+ĐH Giao thông Vận tải (UTC)|Kỹ thuật Ô tô|25.0|24.5|24.8|A00, A01
+ĐH Giao thông Vận tải (UTC)|Kỹ thuật Xây dựng công trình giao thông|22.5|22.0|22.2|A00, A01
+ĐH Giao thông Vận tải (UTC)|Kinh tế xây dựng|23.0|22.5|22.8|A00, A01, D01
+ĐH Công đoàn (TUU)|Quản trị kinh doanh|23.5|23.0|23.2|A00, A01, D01
+ĐH Công đoàn (TUU)|Kế toán|23.0|22.5|22.8|A00, A01, D01
+ĐH Công đoàn (TUU)|Xã hội học|22.0|21.5|21.8|C00, D01
+ĐH Mỏ - Địa chất (HUMG)|Công nghệ thông tin|23.5|23.0|23.2|A00, A01
+ĐH Mỏ - Địa chất (HUMG)|Kỹ thuật Cơ điện tử|22.5|22.0|22.2|A00, A01
+ĐH Mỏ - Địa chất (HUMG)|Kỹ thuật Mỏ|21.0|20.5|20.8|A00, A01
+ĐH Tài nguyên và Môi trường|Kế toán|23.0|22.5|22.8|A00, A01, D01
+ĐH Tài nguyên và Môi trường|Quản lý đất đai|22.5|22.0|22.2|A00, A01, B00
+ĐH Tài nguyên và Môi trường|Khoa học môi trường|21.5|21.0|21.2|A00, B00
